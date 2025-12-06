@@ -21,7 +21,7 @@ This starter app is compatible with any [custom web/mobile frontend](https://doc
 
 ## Coding agents and MCP
 
-This project is designed to work with coding agents like [Cursor](https://www.cursor.com/) and [Claude Code](https://www.anthropic.com/claude-code). 
+This project is designed to work with coding agents like [Cursor](https://www.cursor.com/) and [Claude Code](https://www.anthropic.com/claude-code).
 
 To get the most out of these tools, install the [LiveKit Docs MCP server](https://docs.livekit.io/mcp).
 
@@ -36,16 +36,18 @@ claude mcp add --transport http livekit-docs https://docs.livekit.io/mcp
 ```
 
 For Codex CLI, use this command to install the server:
+
 ```
 codex mcp add --url https://docs.livekit.io/mcp livekit-docs
 ```
 
 For Gemini CLI, use this command to install the server:
+
 ```
 gemini mcp add --transport http livekit-docs https://docs.livekit.io/mcp
 ```
 
-The project includes a complete [AGENTS.md](AGENTS.md) file for these assistants. You can modify this file  your needs. To learn more about this file, see [https://agents.md](https://agents.md).
+The project includes a complete [AGENTS.md](AGENTS.md) file for these assistants. You can modify this file your needs. To learn more about this file, see [https://agents.md](https://agents.md).
 
 ## Dev Setup
 
@@ -68,6 +70,46 @@ You can load the LiveKit environment automatically using the [LiveKit CLI](https
 lk cloud auth
 lk app env -w -d .env.local
 ```
+
+### Database Setup
+
+This project uses Supabase for data persistence. Set up your database:
+
+1. Sign up for [Supabase](https://supabase.com/) and create a new project
+2. Add your Supabase credentials to `.env.local`:
+
+   - `SUPABASE_URL`
+   - `SUPABASE_KEY` (use the service_role key, not anon key)
+
+3. Apply database migrations using one of these methods:
+
+   **Option 1: Supabase Dashboard (Recommended)**
+
+   - Go to your Supabase project dashboard
+   - Navigate to SQL Editor
+   - Copy and paste the contents of `migrations/000_combined_schema.sql`
+   - Execute the SQL
+
+   **Option 2: PostgreSQL CLI**
+
+   ```bash
+   psql 'your-connection-string' -f migrations/000_combined_schema.sql
+   ```
+
+   **Option 3: Supabase CLI**
+
+   ```bash
+   npm install -g supabase
+   supabase link --project-ref your-project-ref
+   supabase db push
+   ```
+
+4. Verify the schema was applied correctly:
+   ```bash
+   uv run python migrations/verify_schema.py
+   ```
+
+See [migrations/README.md](migrations/README.md) for detailed migration documentation.
 
 ## Run the agent
 
@@ -99,15 +141,15 @@ uv run python src/agent.py start
 
 Get started quickly with our pre-built frontend starter apps, or add telephony support:
 
-| Platform | Link | Description |
-|----------|----------|-------------|
-| **Web** | [`livekit-examples/agent-starter-react`](https://github.com/livekit-examples/agent-starter-react) | Web voice AI assistant with React & Next.js |
-| **iOS/macOS** | [`livekit-examples/agent-starter-swift`](https://github.com/livekit-examples/agent-starter-swift) | Native iOS, macOS, and visionOS voice AI assistant |
-| **Flutter** | [`livekit-examples/agent-starter-flutter`](https://github.com/livekit-examples/agent-starter-flutter) | Cross-platform voice AI assistant app |
-| **React Native** | [`livekit-examples/voice-assistant-react-native`](https://github.com/livekit-examples/voice-assistant-react-native) | Native mobile app with React Native & Expo |
-| **Android** | [`livekit-examples/agent-starter-android`](https://github.com/livekit-examples/agent-starter-android) | Native Android app with Kotlin & Jetpack Compose |
-| **Web Embed** | [`livekit-examples/agent-starter-embed`](https://github.com/livekit-examples/agent-starter-embed) | Voice AI widget for any website |
-| **Telephony** | [📚 Documentation](https://docs.livekit.io/agents/start/telephony/) | Add inbound or outbound calling to your agent |
+| Platform         | Link                                                                                                                | Description                                        |
+| ---------------- | ------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------- |
+| **Web**          | [`livekit-examples/agent-starter-react`](https://github.com/livekit-examples/agent-starter-react)                   | Web voice AI assistant with React & Next.js        |
+| **iOS/macOS**    | [`livekit-examples/agent-starter-swift`](https://github.com/livekit-examples/agent-starter-swift)                   | Native iOS, macOS, and visionOS voice AI assistant |
+| **Flutter**      | [`livekit-examples/agent-starter-flutter`](https://github.com/livekit-examples/agent-starter-flutter)               | Cross-platform voice AI assistant app              |
+| **React Native** | [`livekit-examples/voice-assistant-react-native`](https://github.com/livekit-examples/voice-assistant-react-native) | Native mobile app with React Native & Expo         |
+| **Android**      | [`livekit-examples/agent-starter-android`](https://github.com/livekit-examples/agent-starter-android)               | Native Android app with Kotlin & Jetpack Compose   |
+| **Web Embed**    | [`livekit-examples/agent-starter-embed`](https://github.com/livekit-examples/agent-starter-embed)                   | Voice AI widget for any website                    |
+| **Telephony**    | [📚 Documentation](https://docs.livekit.io/agents/start/telephony/)                                                 | Add inbound or outbound calling to your agent      |
 
 For advanced customization, see the [complete frontend guide](https://docs.livekit.io/agents/start/frontend/).
 
