@@ -1,0 +1,4 @@
+# file: /Users/juanse/Developer/CRM/agent-starter-python/src/orchestrator.py
+# hypothesis_version: 6.148.7
+
+[0.0, 'Handling session end', 'Opportunity created', 'Orchestrator closed', 'VAD model loaded', 'attempts', 'auto', 'cartesia/sonic-3', 'channel', 'company', 'company_name', 'conversation_id', 'current_phase', 'duration_seconds', 'email', 'en', 'error_type', 'es', 'greeting', 'language', 'lead_id', 'messages', 'name', 'openai/gpt-4.1-mini', 'opportunity_id', 'phone', 'pstn', 'pt', 'qualification_score', 'room_name', 'session_id', 'transcript_length', 'voice_id', 'web', 'whatsapp']

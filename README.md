@@ -71,6 +71,29 @@ lk cloud auth
 lk app env -w -d .env.local
 ```
 
+### LLM Configuration
+
+This project is configured to use **Google Gemini** as the LLM. Add your Gemini API key to `.env.local`:
+
+- `GOOGLE_API_KEY`
+
+If you prefer to use OpenAI instead, you can set `OPENAI_API_KEY` and update the agent configuration in `src/agent.py`.
+
+See [GEMINI_CONFIG.md](GEMINI_CONFIG.md) for detailed configuration instructions.
+
+### First Version Scope (MVP)
+
+The initial version focuses on **web-based voice interactions**. The following features are optional and not required for the first version:
+
+- ❌ WhatsApp integration (commented out in `.env.example`)
+- ❌ PSTN/SIP telephony fallback (commented out in `.env.example`)
+- ❌ Admin panel for context management
+- ❌ Document processing and semantic search
+
+These features can be enabled later by uncommenting the relevant environment variables and implementing the corresponding endpoints.
+
+**See [MVP_SCOPE.md](MVP_SCOPE.md) for detailed information about what's included in the first version and the roadmap for future phases.**
+
 ### Database Setup
 
 This project uses Supabase for data persistence. Set up your database:

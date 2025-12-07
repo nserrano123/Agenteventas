@@ -1,0 +1,4 @@
+# file: /Users/juanse/Developer/CRM/agent-starter-python/src/database.py
+# hypothesis_version: 6.148.7
+
+[1.0, 'SUPABASE_KEY', 'SUPABASE_URL', 'attempt', 'delay', 'error', 'error_type', 'id', 'max_retries', 'opportunities', 'url']

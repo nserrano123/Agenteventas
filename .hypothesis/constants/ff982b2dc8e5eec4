@@ -1,0 +1,4 @@
+# file: /Users/juanse/Developer/CRM/agent-starter-python/src/livekit_manager.py
+# hypothesis_version: 6.148.7
+
+[300, 3600, 'LIVEKIT_API_KEY', 'LIVEKIT_API_SECRET', 'LIVEKIT_URL', 'Room found', 'Room not found', 'channel', 'empty_timeout', 'error_type', 'livekit_url', 'max_participants', 'opportunity_id', 'participant_identity', 'room_count', 'room_name', 'ttl', 'verify_ssl', 'web']

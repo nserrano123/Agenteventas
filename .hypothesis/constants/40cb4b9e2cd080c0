@@ -1,0 +1,4 @@
+# file: /Users/juanse/Developer/CRM/agent-starter-python/src/context_manager.py
+# hypothesis_version: 6.148.7
+
+[100, 200, 1000, '.docx', '.md', '.pdf', '.txt', 'OPENAI_API_KEY', 'chunk_index', 'chunk_length', 'chunk_overlap', 'chunk_size', 'content', 'context_embeddings', 'distance', 'document_id', 'embedding', 'embedding_model', 'error_type', 'file_path', 'file_type', 'filter', 'has_filters', 'match_count', 'metadata', 'num_chunks', 'num_pages', 'num_paragraphs', 'num_results', 'query', 'query_embedding', 'score', 'text_length', 'top_k', 'top_score', 'total_chars', 'total_chunks', 'utf-8']

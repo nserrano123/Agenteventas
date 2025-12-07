@@ -1,0 +1,4 @@
+# file: /Users/juanse/Developer/CRM/agent-starter-python/src/agent.py
+# hypothesis_version: 6.148.7
+
+['.env.local', '__main__', 'agent', 'cartesia/sonic-3', 'en', 'openai/gpt-4.1-mini', 'room', 'vad']

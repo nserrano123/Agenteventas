@@ -1,0 +1,4 @@
+# file: /Users/juanse/Developer/CRM/agent-starter-python/src/tools.py
+# hypothesis_version: 6.148.7
+
+[100, 'CRM', 'ERP', 'HEALTH', 'HR', 'OTHER', 'TMS', 'channel', 'company_name', 'conversation_id', 'demo', 'domain', 'en', 'error_type', 'es', 'follow_up', 'has_company_name', 'has_current_software', 'has_pain_points', 'high', 'low', 'medium', 'meeting', 'need_description', 'next_step', 'not_fit', 'opportunity_id', 'pending', 'pstn', 'pt', 'score', 'transcript_length', 'urgency', 'web', 'whatsapp']
